@@ -1,0 +1,30 @@
+# Thư mục tạm & cache của Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# Bản build game & file tải về nặng
+ZombieShooter/
+HFDownloads/
+*.exe
+*.dll
+*.apk
+*.x86_64
+*.so
+*.zip
+*.rar
+*.7z
+
+# File cấu hình IDE cá nhân
+.vs/
+.idea/
+.zed/
+*.csproj
+*.sln
+*.suo
+*.user
+My project/Assets/Rocks and Vegetation Pack/Models/Rock 9.fbx
